@@ -187,97 +187,97 @@
     },
     {
         "name": "6.25K 直角环线 Leg 1",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [0, 6250],
         "to": [6250, 6250]
     },
     {
         "name": "6.25K 直角环线 Leg 2",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [6250, 6250],
         "to": [6250, 0]
     },
     {
         "name": "6.25K 直角环线 Leg 3",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [6250, -0],
         "to": [6250, -6250]
     },
     {
         "name": "6.25K 直角环线 Leg 4",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [6250, -6250],
         "to": [0, -6250]
     },
     {
         "name": "6.25K 直角环线 Leg 5",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-0, -6250],
         "to": [-6250, -6250]
     },
     {
         "name": "6.25K 直角环线 Leg 6",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-6250, -6250],
         "to": [-6250, -0]
     },
     {
         "name": "6.25K 直角环线 Leg 7",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-6250, 0],
         "to": [-6250, 6250]
     },
     {
         "name": "6.25K 直角环线 Leg 8",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-6250, 6250],
         "to": [-0, 6250]
     },
     {
         "name": "7.5K 直角环线 Leg 1",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [0, 7500],
         "to": [7500, 7500]
     },
     {
         "name": "7.5K 直角环线 Leg 2",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [7500, 7500],
         "to": [7500, 0]
     },
     {
         "name": "7.5K 直角环线 Leg 3",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [7500, -0],
         "to": [7500, -7500]
     },
     {
         "name": "7.5K 直角环线 Leg 4",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [7500, -7500],
         "to": [0, -7500]
     },
     {
         "name": "7.5K 直角环线 Leg 5",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-0, -7500],
         "to": [-7500, -7500]
     },
     {
         "name": "7.5K 直角环线 Leg 6",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-7500, -7500],
         "to": [-7500, -0]
     },
     {
         "name": "7.5K 直角环线 Leg 7",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-7500, 0],
         "to": [-7500, 7500]
     },
     {
         "name": "7.5K 直角环线 Leg 8",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-7500, 7500],
         "to": [-0, 7500]
     },
@@ -1399,25 +1399,25 @@
     },
     {
         "name": "10K 钻石环线 Leg 1",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [-0, 10000],
         "to": [10000, -0]
     },
     {
         "name": "10K 钻石环线 Leg 2",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [10000, 0],
         "to": [-0, -10000]
     },
     {
         "name": "10K 钻石环线 Leg 3",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [0, -10000],
         "to": [-10000, 0]
     },
     {
         "name": "10K 钻石环线 Leg 4",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [-10000, -0],
         "to": [0, 10000]
     },
@@ -1573,7 +1573,7 @@
     },
     {
         "name": "+Z 10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [10000, 10000],
         "to": [10000, 50000]
     },
@@ -1634,7 +1634,7 @@
     },
     {
         "name": "+Z -10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-10000, 10000],
         "to": [-10000, 50000]
     },
@@ -1695,7 +1695,7 @@
     },
     {
         "name": "+X 10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [10000, 10000],
         "to": [50000, 10000]
     },
@@ -1756,7 +1756,7 @@
     },
     {
         "name": "+X -10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [10000, -10000],
         "to": [50000, -10000]
     },
@@ -1817,7 +1817,7 @@
     },
     {
         "name": "-Z 10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [10000, -10000],
         "to": [10000, -50000]
     },
@@ -1878,7 +1878,7 @@
     },
     {
         "name": "-Z -10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-10000, -10000],
         "to": [-10000, -50000]
     },
@@ -1939,7 +1939,7 @@
     },
     {
         "name": "-X -10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-10000, -10000],
         "to": [-50000, -10000]
     },
@@ -2000,7 +2000,7 @@
     },
     {
         "name": "-X 10K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-10000, 10000],
         "to": [-50000, 10000]
     },
