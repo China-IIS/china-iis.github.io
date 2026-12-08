@@ -1646,7 +1646,7 @@
     },
     {
         "name": "+Z -20K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-20000, 20000],
         "to": [-20000, 50000]
     },
@@ -1707,7 +1707,7 @@
     },
     {
         "name": "+X 20K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [20000, 20000],
         "to": [50000, 20000]
     },
