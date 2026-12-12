@@ -1423,25 +1423,25 @@
     },
     {
         "name": "25K 钻石环线 Leg 1",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [-0, 25000],
         "to": [25000, -0]
     },
     {
         "name": "25K 钻石环线 Leg 2",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [25000, 0],
         "to": [-0, -25000]
     },
     {
         "name": "25K 钻石环线 Leg 3",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [0, -25000],
         "to": [-25000, 0]
     },
     {
         "name": "25K 钻石环线 Leg 4",
-        "state": "planned",
+        "state": "diagonal_paved",
         "from": [-25000, -0],
         "to": [0, 25000]
     },
