@@ -1597,7 +1597,7 @@
     },
     {
         "name": "+Z 30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [30000, 30000],
         "to": [30000, 50000]
     },
@@ -1658,7 +1658,7 @@
     },
     {
         "name": "+Z -30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-30000, 30000],
         "to": [-30000, 50000]
     },
@@ -1719,7 +1719,7 @@
     },
     {
         "name": "+X 30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [30000, 30000],
         "to": [50000, 30000]
     },
@@ -1780,7 +1780,7 @@
     },
     {
         "name": "+X -30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [30000, -30000],
         "to": [50000, -30000]
     },
@@ -1841,7 +1841,7 @@
     },
     {
         "name": "-Z 30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [30000, -30000],
         "to": [30000, -50000]
     },
@@ -1902,7 +1902,7 @@
     },
     {
         "name": "-Z -30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-30000, -30000],
         "to": [-30000, -50000]
     },
@@ -1963,7 +1963,7 @@
     },
     {
         "name": "-X -30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-30000, -30000],
         "to": [-50000, -30000]
     },
@@ -2024,7 +2024,7 @@
     },
     {
         "name": "-X 30K 网格公路",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-30000, 30000],
         "to": [-50000, 30000]
     },
