@@ -763,49 +763,49 @@
     },
     {
         "name": "55K 直角环线 Leg 1",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [0, 55000],
         "to": [55000, 55000]
     },
     {
         "name": "55K 直角环线 Leg 2",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [55000, 55000],
         "to": [55000, 0]
     },
     {
         "name": "55K 直角环线 Leg 3",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [55000, -0],
         "to": [55000, -55000]
     },
     {
         "name": "55K 直角环线 Leg 4",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [55000, -55000],
         "to": [0, -55000]
     },
     {
         "name": "55K 直角环线 Leg 5",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-0, -55000],
         "to": [-55000, -55000]
     },
     {
         "name": "55K 直角环线 Leg 6",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-55000, -55000],
         "to": [-55000, -0]
     },
     {
         "name": "55K 直角环线 Leg 7",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-55000, 0],
         "to": [-55000, 55000]
     },
     {
         "name": "55K 直角环线 Leg 8",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-55000, 55000],
         "to": [-0, 55000]
     },
@@ -859,49 +859,49 @@
     },
     {
         "name": "75K 直角环线 Leg 1",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [0, 75000],
         "to": [75000, 75000]
     },
     {
         "name": "75K 直角环线 Leg 2",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [75000, 75000],
         "to": [75000, 0]
     },
     {
         "name": "75K 直角环线 Leg 3",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [75000, -0],
         "to": [75000, -75000]
     },
     {
         "name": "75K 直角环线 Leg 4",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [75000, -75000],
         "to": [0, -75000]
     },
     {
         "name": "75K 直角环线 Leg 5",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-0, -75000],
         "to": [-75000, -75000]
     },
     {
         "name": "75K 直角环线 Leg 6",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-75000, -75000],
         "to": [-75000, -0]
     },
     {
         "name": "75K 直角环线 Leg 7",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-75000, 0],
         "to": [-75000, 75000]
     },
     {
         "name": "75K 直角环线 Leg 8",
-        "state": "planned",
+        "state": "main_axis_paved",
         "from": [-75000, 75000],
         "to": [-0, 75000]
     },
@@ -1411,25 +1411,25 @@
     },
     {
         "name": "12.5K 钻石环线 Leg 1",
-        "state": "diagonal_planed",
+        "state": "planned",
         "from": [-0, 12500],
         "to": [12500, -0]
     },
     {
         "name": "12.5K 钻石环线 Leg 2",
-        "state": "diagonal_planed",
+        "state": "planned",
         "from": [12500, 0],
         "to": [-0, -12500]
     },
     {
         "name": "12.5K 钻石环线 Leg 3",
-        "state": "diagonal_planed",
+        "state": "planned",
         "from": [0, -12500],
         "to": [-12500, 0]
     },
     {
         "name": "12.5K 钻石环线 Leg 4",
-        "state": "diagonal_planed",
+        "state": "planned",
         "from": [-12500, -0],
         "to": [0, 12500]
     },
