@@ -1410,6 +1410,30 @@
         "to": [0, 10000]
     },
     {
+        "name": "12.5K 钻石环线 Leg 1",
+        "state": "diagonal_planed",
+        "from": [-0, 12500],
+        "to": [12500, -0]
+    },
+    {
+        "name": "12.5K 钻石环线 Leg 2",
+        "state": "diagonal_planed",
+        "from": [12500, 0],
+        "to": [-0, -12500]
+    },
+    {
+        "name": "12.5K 钻石环线 Leg 3",
+        "state": "diagonal_planed",
+        "from": [0, -12500],
+        "to": [-12500, 0]
+    },
+    {
+        "name": "12.5K 钻石环线 Leg 4",
+        "state": "diagonal_planed",
+        "from": [-12500, -0],
+        "to": [0, 12500]
+    },
+    {
         "name": "25K 钻石环线 Leg 1",
         "state": "diagonal_paved",
         "from": [-0, 25000],
